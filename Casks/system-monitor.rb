@@ -1,6 +1,6 @@
 cask "system-monitor" do
-  version "0.7.0"
-  sha256 "19d81437f8e99df3337dcb4728f0429919d160c1b4f83eaae89ebafea6d22e46"
+  version "0.7.1"
+  sha256 "3607157a62e7321108d497da9bfc13c5f0ec4fb80c43d5c4750b6f19651db382"
 
   url "https://github.com/delarc0/system-monitor/releases/download/v#{version}/SystemMonitor-#{version}.zip"
   name "System Monitor"
